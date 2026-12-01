@@ -4,8 +4,8 @@
 #   brew install --cask terndesk/tap/terndesk
 # Update with packaging/bump.sh <version>. Never push the all-zero placeholder checksum.
 cask "terndesk" do
-  version "1.0.5"
-  sha256 "ffa29f066e1a7f0e064fac174fcdee8daaeafdbc308e6116d3813529b249286c"
+  version "1.0.6"
+  sha256 "fcb7e393899a15022612169957218fa8b97e9662c4e6eb35a79ba9d0edc4ee04"
 
   url "https://github.com/terndesk/tern-releases/releases/download/v#{version}/Terndesk-mac.dmg"
   name "Terndesk"
